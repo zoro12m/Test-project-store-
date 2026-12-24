@@ -1,0 +1,4 @@
+/* Only in the preview: a way between the shop and the dashboard. Printing is not possible inside the preview frame. */
+.peek { position: fixed; z-index: 60; left: 16px; bottom: 16px; padding: 11px 18px; border-radius: 99px; background: var(--lime); color: #1b1d1c; font-weight: 650; box-shadow: 0 8px 24px #0004; }
+.order-tools button { display: none; }
+@media (max-width: 860px) { .peek { left: auto; right: 12px; bottom: 88px; padding: 9px 14px; font-size: 14px; } }
